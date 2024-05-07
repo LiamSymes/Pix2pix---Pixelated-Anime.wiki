@@ -10,6 +10,8 @@ Welcome to the Pix2pix---Pixelated-Anime wiki!
 ### Test 6
 **# Results**
 ## All Epoch Iterations
+![image](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/52246059-2e62-4359-b9b9-42fb294d3fcc)
+
 ## Original Image Comparisons
 **# Further Work**
 ## Newer models
