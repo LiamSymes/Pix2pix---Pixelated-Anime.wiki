@@ -1,7 +1,7 @@
 Welcome to the Pix2pix---Pixelated-Anime wiki!
 
-#**Introduction**
-**# Testing**
+# Introduction
+# Testing
 ## Test 1 - 25-25 Epoch
 ## Test 2 - 50-50 Epoch
 ## Test 3 - 100-100 Epoch
