@@ -6,6 +6,6 @@ Welcome to the Pix2pix---Pixelated-Anime wiki!
 ## Test 2 - 50-50 Epoch
 ## Test 3 - 100-100 Epoch
 ## Test 4 - 150-150 Epoch
-## # Test 5 - 200-200 Epoch
+## Test 5 - 200-200 Epoch
 # Results
 # Further Work
