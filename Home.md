@@ -8,4 +8,7 @@ Welcome to the Pix2pix---Pixelated-Anime wiki!
 ## Test 4 - 150-150 Epoch
 ## Test 5 - 200-200 Epoch
 # Results
+## All Epoch Iterations
+## Original Image Comparisons
 # Further Work
+## Newer models
