@@ -48,6 +48,10 @@ All the following images were generated using perchance text-to-image generator 
 The prompt used was: "male knight, blue eyes, gold lined armour, blue cape"
 The reasoning behind this test, was to see what quality image you could get from describing the pixelated reference image character.
 
+Original reference image: 
+
+![132763-537e72b6b7ca2513e28b8da9166812f0](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/525c8723-8adc-4439-8fd6-e981e1720df6)
+
 ![image](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/a6cc6c21-eec4-4acc-b7ac-9586311b40ef)
 
 ![image](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/f482142c-e9c0-43cb-85d2-ec891b995abb)
