@@ -44,6 +44,16 @@ However the change strength was manipulated.
 
 
 ## Perchance Testing
+All the following images were generated using perchance text-to-image generator which uses Stable Diffusion.
+The prompt used was: "male knight, blue eyes, gold lined armour, blue cape"
+The reasoning behind this test, was to see what quality image you could get from describing the pixelated reference image character.
+
+![image](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/a6cc6c21-eec4-4acc-b7ac-9586311b40ef)
+
+![image](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/f482142c-e9c0-43cb-85d2-ec891b995abb)
+
+![image](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/4afee2fd-5d97-4733-932d-089687779b77)
+
 # Pix2Pix Testing
 ## Pix2Pix Test 1 - 25-25 Epoch
 
