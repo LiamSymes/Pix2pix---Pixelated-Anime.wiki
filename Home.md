@@ -33,6 +33,10 @@ However the change strength was manipulated.
 
 ![image](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/956c7ae4-1c06-430e-86ea-446e18f35f7b)
 
+
+
+
+
 100% Change Strength
 
 ![image](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/0d738203-1951-4ca3-b21b-b3a638484267)
