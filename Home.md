@@ -21,14 +21,17 @@ A repository including Google Colab repositories that allow for pixelisation of 
 ![test_image_9_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/16423104-ee36-422f-a701-9bf2347fa6b2)
 ![test_image_10_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/d10f1919-d0e3-4ee0-a5f9-a6df533eb539)
 ## Test 2 - 50-50 Epoch
+![test_image_6_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/0a6538b7-5829-4f39-a5a4-949e555f1682)
+
 ![test_image_8_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/555d25d9-0b88-4ae4-bebc-6ae132f6f9b4)
 ![test_image_2_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/722e4360-03c5-4767-b61b-ff57b5d3525d)
+
 ![test_image_3_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/7c4e8934-65d2-48c8-a60f-8bcd3b7c93cc)
-![test_image_4_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/d15e24f0-747f-478d-917f-6d1bcc1d25e5)
-![test_image_6_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/0a6538b7-5829-4f39-a5a4-949e555f1682)
 ![test_image_5_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/16f61bfe-bb25-4df0-ad7b-b02ffdf65e5e)
 
+![test_image_4_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/d15e24f0-747f-478d-917f-6d1bcc1d25e5)
 ![test_image_7_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/387aeb5a-8c75-4b19-8f71-a9550b0ab653)
+
 ![test_image_1_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/37cddbe7-72f5-4928-ab21-e8bc7403c10d)
 ![test_image_9_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/443effe7-1cbe-4ade-bd1c-c40c037b1e43)
 ![test_image_10_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/a68bbc5d-35a3-4d40-97e0-90eea950d883)
