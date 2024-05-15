@@ -70,6 +70,7 @@ A repository including Google Colab repositories that allow for pixelisation of 
 ![test_image_1_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/658ec57d-20c8-4c03-9d23-46eca213ab64)
 ![test_image_9_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/486f93d8-d1a9-4300-9c65-04564b863c81)
 ![test_image_10_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/cd3019d4-ef06-4485-9889-cdbba25f4115)
+
 ## Test 5 - 200-200 Epoch
 ![test_image_6_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/eb7d6b16-5b17-4ad8-85bf-b82f2c5c567c)
 
@@ -87,13 +88,49 @@ A repository including Google Colab repositories that allow for pixelisation of 
 ![test_image_9_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/e7c219e7-5063-48b1-97d5-4d41042901bc)
 ![test_image_10_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/fec6cd5c-cd7a-4c16-b51b-d29e83f87492)
 
-### Test 6 - Tested on images with a higher level of pixelisation. (100-100 EPOCH)
+### Test 6 - Tested on images with a higher level of pixelisation. (100-100 Epoch)
 
 All image sets in this test will follow the order: Pixelated image, Pix2Pix generation and then the original image.
+![test_image_6_real_A](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/be99cf37-1fc0-4879-9c92-4d694b48a188)
+![test_image_6_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/050ac8cf-c78c-4620-ac1f-236b2d9f29ed)
+![test_image_6_real_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/1208f8fe-fd4e-48c5-9b9f-2dcad81adcb0)
+
+![test_image_8_real_A](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/1eca4f74-a6e7-4417-8a9f-083471b42e6c)
+![test_image_8_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/a4436d79-3ba9-4ebd-b539-d72a5da66dbd)
+![test_image_8_real_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/e800f926-9e86-42f3-a0b5-df2e1ea5b7e3)
+
+![test_image_2_real_A](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/a09cdd9f-9980-4960-a6c6-ef7aa32d9fd9)
+![test_image_2_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/6e2a104e-841c-4733-b159-05f2f05fa03b)
+![test_image_2_real_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/a4c1213b-d9cc-4148-a9f8-b1c2e3abd283)
+
+![test_image_3_real_A](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/27baff42-c7a4-4bff-9fdd-2cb567bd4d51)
+![test_image_3_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/a2882325-8c9d-4bdc-9622-451a9246eaac)
+![test_image_3_real_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/d65ae560-365a-44d3-9bb7-f68f441e0163)
+
+![test_image_5_real_A](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/dc6fb099-be8a-438f-b7af-6e01a1f07d36)
+![test_image_5_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/68d289b5-538f-4ac1-b65f-832ef7f35b4a)
+![test_image_5_real_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/9f55da5a-98eb-4c06-93b8-9c485e09fdd9)
+
+![test_image_4_real_A](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/9f807e37-5d33-4435-bb32-caa3739179d5)
+![test_image_4_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/468342a2-c602-4f6d-b8df-91824ce590a4)
+![test_image_4_real_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/3a9a1acb-f2fe-4efb-a4f8-4542b62a6e55)
+
+![test_image_7_real_A](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/492c0bb8-4bd4-4c7f-92a0-b3a629c280d0)
+![test_image_7_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/5957ce6c-7cde-4f06-8fe7-bf1ad87504d0)
+![test_image_7_real_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/5d34dd77-8a40-42b8-b7b3-c68411e2254d)
 
 ![test_image_1_real_A](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/4c5b6728-f4fd-44ff-a498-f3174de8d86f)
 ![test_image_1_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/6582f84b-d065-490d-8ea1-04be3a2f1fb2)
 ![test_image_1_real_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/a39f34f5-058c-4373-bf51-3a60cde9b63c)
+
+![test_image_9_real_A](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/81029266-8daf-40cb-80dc-22343c14f519)
+![test_image_9_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/cd55047f-2f50-41dc-8ff4-a65a0e07adf6)
+![test_image_9_real_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/7e348c48-bafb-4640-97b4-53e843af08e8)
+
+![test_image_10_real_A](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/6f164dd1-55de-4801-8e81-9b4c299259c1)
+![test_image_10_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/6f9db1f0-7d6c-40e4-b724-30d16aa5fe82)
+![test_image_10_real_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/55a007c8-d2d5-4d35-bc4e-03ada153c798)
+
 
 
 
