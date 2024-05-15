@@ -87,11 +87,13 @@ A repository including Google Colab repositories that allow for pixelisation of 
 ![test_image_9_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/e7c219e7-5063-48b1-97d5-4d41042901bc)
 ![test_image_10_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/fec6cd5c-cd7a-4c16-b51b-d29e83f87492)
 
-### Test 6
+### Test 6 - Tested on images with a higher level of pixelisation. 
+All image sets in this test will follow the order: Pixelated image, Pix2Pix generation and then the original image.
 
-Real pixelated version ![test_image_1_real_A](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/4c5b6728-f4fd-44ff-a498-f3174de8d86f)
-Original image ![test_image_1_real_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/a39f34f5-058c-4373-bf51-3a60cde9b63c)
-Pix2Pix generation ![test_image_1_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/6582f84b-d065-490d-8ea1-04be3a2f1fb2)
+![test_image_1_real_A](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/4c5b6728-f4fd-44ff-a498-f3174de8d86f)
+![test_image_1_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/6582f84b-d065-490d-8ea1-04be3a2f1fb2)
+![test_image_1_real_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/a39f34f5-058c-4373-bf51-3a60cde9b63c)
+
 
 
 **# Results**
