@@ -2,7 +2,7 @@ Welcome to the Pix2pix---Pixelated-Anime wiki!
 
 # Introduction
 A repository including Google Colab repositories that allow for pixelisation of images and use of Pix2Pix. This GitHub Repository will also include results from various training sets and tests.
-# Testing
+# Pix2Pix Testing
 ## Pix2Pix Test 1 - 25-25 Epoch
 
 ![test_image_6_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/542903eb-03f6-43db-abd3-5e27da09b214)
