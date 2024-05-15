@@ -4,7 +4,7 @@ Welcome to the Pix2pix---Pixelated-Anime wiki!
 A repository including Google Colab repositories that allow for pixelisation of images and use of Pix2Pix. This GitHub Repository will also include results from various training sets and tests.
 # Testing
 # Testing
-## Test 1 - 25-25 Epoch
+## Pix2Pix Test 1 - 25-25 Epoch
 
 ![test_image_6_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/542903eb-03f6-43db-abd3-5e27da09b214)
 
@@ -20,7 +20,7 @@ A repository including Google Colab repositories that allow for pixelisation of 
 ![test_image_1_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/a8f0ef0c-c2c8-4009-bd14-6c05b2edf172)
 ![test_image_9_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/16423104-ee36-422f-a701-9bf2347fa6b2)
 ![test_image_10_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/d10f1919-d0e3-4ee0-a5f9-a6df533eb539)
-## Test 2 - 50-50 Epoch
+## Pix2Pix Test 2 - 50-50 Epoch
 ![test_image_6_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/0a6538b7-5829-4f39-a5a4-949e555f1682)
 
 ![test_image_8_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/555d25d9-0b88-4ae4-bebc-6ae132f6f9b4)
@@ -37,7 +37,7 @@ A repository including Google Colab repositories that allow for pixelisation of 
 ![test_image_10_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/a68bbc5d-35a3-4d40-97e0-90eea950d883)
 
 
-## Test 3 - 100-100 Epoch
+## Pix2Pix Test 3 - 100-100 Epoch
 ![test_image_6_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/0d938a3b-2fad-4181-b6fa-ec6f8fc5b1e7)
 
 ![test_image_8_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/7f121dcd-c465-4f0b-a11d-8754f150f9c8)
@@ -53,7 +53,7 @@ A repository including Google Colab repositories that allow for pixelisation of 
 ![test_image_9_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/98f95a3b-6c2c-4b3e-b4aa-4c202fe84862)
 ![test_image_10_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/c5807a92-7bfd-45c8-ac0d-750f68fb2a7a)
 
-## Test 4 - 150-150 Epoch
+## Pix2Pix Test 4 - 150-150 Epoch
 ![test_image_6_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/d40cd973-8fb2-4650-b5aa-ff92907b5495)
 
 
@@ -71,7 +71,7 @@ A repository including Google Colab repositories that allow for pixelisation of 
 ![test_image_9_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/486f93d8-d1a9-4300-9c65-04564b863c81)
 ![test_image_10_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/cd3019d4-ef06-4485-9889-cdbba25f4115)
 
-## Test 5 - 200-200 Epoch
+## Pix2Pix Test 5 - 200-200 Epoch
 ![test_image_6_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/eb7d6b16-5b17-4ad8-85bf-b82f2c5c567c)
 
 
@@ -88,7 +88,7 @@ A repository including Google Colab repositories that allow for pixelisation of 
 ![test_image_9_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/e7c219e7-5063-48b1-97d5-4d41042901bc)
 ![test_image_10_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/fec6cd5c-cd7a-4c16-b51b-d29e83f87492)
 
-### Test 6 - Tested on images with a higher level of pixelisation. (100-100 Epoch)
+### Pix2Pix Test 6 - Tested on images with a higher level of pixelisation. (100-100 Epoch)
 
 All image sets in this test will follow the order: Pixelated image, Pix2Pix generation and then the original image.
 ![test_image_6_real_A](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/be99cf37-1fc0-4879-9c92-4d694b48a188)
@@ -134,11 +134,11 @@ All image sets in this test will follow the order: Pixelated image, Pix2Pix gene
 
 
 
-# Results
+# Pix2Pix Results
 ## All Epoch Iterations
 ![image](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/52246059-2e62-4359-b9b9-42fb294d3fcc)
 
-## Original Image Comparisons
+## Pix2Pix Original Image Comparisons
 ![image](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/db429083-f795-43fa-b90c-2bb544f997e9)
 
 # Further Work
