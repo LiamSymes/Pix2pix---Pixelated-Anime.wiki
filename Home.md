@@ -143,3 +143,4 @@ All image sets in this test will follow the order: Pixelated image, Pix2Pix gene
 
 # Further Work
 ## Newer models
+There are newer models for image generation such as image-to-image turbo and Pix2pix turbo
