@@ -4,11 +4,15 @@ Welcome to the Pix2pix---Pixelated-Anime wiki!
 A repository including Google Colab repositories that allow for pixelisation of images and use of Pix2Pix. This GitHub Repository will also include results from various training sets and tests.
 # Initial Research
 ## Dezgo Testing
+
 Experimenting with Dezgo image-to-image with text prompts image generation.
 
 Original reference image:
 
 ![132763-537e72b6b7ca2513e28b8da9166812f0](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/525c8723-8adc-4439-8fd6-e981e1720df6)
+
+
+### Anything 5.0 (Anime)
 
 
 
