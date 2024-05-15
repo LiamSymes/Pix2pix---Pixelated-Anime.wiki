@@ -44,9 +44,9 @@ However the change strength was manipulated.
 
 
 ## Perchance Testing
-All the following images were generated using perchance text-to-image generator which uses Stable Diffusion.
+All the following anime images were generated using perchance text-to-image generator which uses Stable Diffusion.
 The prompt used was: "male knight, blue eyes, gold lined armour, blue cape"
-The reasoning behind this test, was to see what quality image you could get from describing the pixelated reference image character.
+The reasoning behind this test, was to see what kind of quality image you could get from describing the pixelated reference image character.
 
 Original reference image: 
 
