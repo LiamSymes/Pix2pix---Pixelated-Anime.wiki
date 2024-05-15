@@ -87,7 +87,8 @@ A repository including Google Colab repositories that allow for pixelisation of 
 ![test_image_9_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/e7c219e7-5063-48b1-97d5-4d41042901bc)
 ![test_image_10_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/fec6cd5c-cd7a-4c16-b51b-d29e83f87492)
 
-### Test 6 - Tested on images with a higher level of pixelisation. 
+### Test 6 - Tested on images with a higher level of pixelisation. (100-100 EPOCH)
+
 All image sets in this test will follow the order: Pixelated image, Pix2Pix generation and then the original image.
 
 ![test_image_1_real_A](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/4c5b6728-f4fd-44ff-a498-f3174de8d86f)
