@@ -90,8 +90,8 @@ A repository including Google Colab repositories that allow for pixelisation of 
 ### Test 6
 
 Real pixelated version ![test_image_1_real_A](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/4c5b6728-f4fd-44ff-a498-f3174de8d86f)
-![test_image_1_real_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/a39f34f5-058c-4373-bf51-3a60cde9b63c)
-![test_image_1_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/6582f84b-d065-490d-8ea1-04be3a2f1fb2)
+Original image ![test_image_1_real_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/a39f34f5-058c-4373-bf51-3a60cde9b63c)
+Pix2Pix generation ![test_image_1_fake_B](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/6582f84b-d065-490d-8ea1-04be3a2f1fb2)
 
 
 **# Results**
