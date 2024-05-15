@@ -97,12 +97,12 @@ All image sets in this test will follow the order: Pixelated image, Pix2Pix gene
 
 
 
-**# Results**
+# Results
 ## All Epoch Iterations
 ![image](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/52246059-2e62-4359-b9b9-42fb294d3fcc)
 
 ## Original Image Comparisons
 ![image](https://github.com/LiamSymes/Pix2pix---Pixelated-Anime/assets/92035943/db429083-f795-43fa-b90c-2bb544f997e9)
 
-**# Further Work**
+# Further Work
 ## Newer models
